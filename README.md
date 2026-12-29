@@ -35,3 +35,7 @@ Some devices and firewalls block pings, so 100% dropped does not always mean a d
 Run `build.cmd`. It uses the C# compiler included with Windows, so nothing else is needed.
 
 The device list and settings are stored in `%APPDATA%\PingMonitor\settings.txt`.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE). Copyright © 2026 Rikki Keene.
